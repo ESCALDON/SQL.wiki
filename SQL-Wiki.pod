@@ -2,7 +2,7 @@
 
 En este proyecto se encuentran las Consulta solicitadas para la Practica 5 de la asignatura Entornos de Desarrollo. Estas consultas están relacionadas con la base de datos de juegos "Steam". 
 
-Se ha usado [SQL Server](https://www.microsoft.com/es-es/sql-server/) como motor de base de datos.
+Se ha usado L<SQL Server|https://www.microsoft.com/es-es/sql-server/> como motor de base de datos.
 
     1. Lista todas las columnas de la tabla.
     2. Lista todos los diferentes géneros, eliminando duplicados.
