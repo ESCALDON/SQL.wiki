@@ -1,4 +1,4 @@
-# Práctica 5 - SQL Server
+# Práctica 5 - SQL Wiki
 
 En este proyecto se encuentran las Consulta solicitadas para la Practica 5 de la asignatura Entornos de Desarrollo. Estas consultas están relacionadas con la base de datos de juegos “Steam”.
 
