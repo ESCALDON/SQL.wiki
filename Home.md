@@ -1,8 +1,8 @@
-=head1 Práctica 5 - SQL Server
+# Práctica 5 - SQL Server
 
 En este proyecto se encuentran las Consulta solicitadas para la Practica 5 de la asignatura Entornos de Desarrollo. Estas consultas están relacionadas con la base de datos de juegos “Steam”.
 
-Se ha usado [L<SQL Server|https://www.microsoft.com/es-es/sql-server/>](https://www.microsoft.com/es-es/sql-server/) como motor de base de datos.
+Se ha usado [SQL Server](https://www.microsoft.com/es-es/sql-server/) como motor de base de datos.
 
 Lista todas las columnas de la tabla.
 Lista todos los diferentes géneros, eliminando duplicados.
